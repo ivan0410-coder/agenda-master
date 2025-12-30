@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Administración | AgendaMaster</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="logo">AgendaMaster 📅 <span style="font-size: 0.8rem; color: #666;">ADMIN PANEL</span></div>
+        <nav>
+            <a href="index.html" class="btn-admin">Ver Web</a>
+            <button id="logoutBtn" class="btn-delete" style="margin-left: 10px;">Cerrar Sesión</button>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container" style="max-width: 1000px;">
+            <h1>Gestión de Turnos</h1>
+            <p>Lista de todas las citas reservadas.</p>
+            
+            <div class="table-responsive">
+                <table id="bookingsTable">
+                    <thead>
+                        <tr>
+                            <th>Fecha</th>
+                            <th>Hora</th>
+                            <th>Cliente</th>
+                            <th>Teléfono</th>
+                            <th>Servicio</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tableBody">
+                        </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <script type="module" src="js/firebase-config.js"></script>
+<script type="module" src="js/admin.js"></script>
+<script type="module" src="js/auth.js"></script>
+
+</body>
+</html>
